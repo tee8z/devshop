@@ -121,7 +121,7 @@ let
 
     usage() {
       echo "Usage: zed-update-flake VERSION"
-      echo "Example: zed-update-flake 1.18.0"
+      echo "Example: zed-update-flake 1.30.2"
     }
 
     if [ "$#" -ne 1 ]; then
