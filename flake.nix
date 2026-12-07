@@ -21,8 +21,8 @@
       system = "x86_64-linux";
       vscodeVersion = "1.144.0";
       vscodeRevision = "2c33b50b16c472efe58357d1d2a8a5414bc23fbf";
-      zedVersion = "1.30.2";
-      zedHash = "sha256-IQ5qCNxTQxIyVN+pud16boKOasKxD5jNTtG9fWjMot8=";
+      zedVersion = "1.31.0";
+      zedHash = "sha256-JMPn0AsGJx6fINcfS5v/mAnmoC2E9Nwowy+aqJwyK7c=";
       # Node.js October 2026 security release, as the official prebuilt
       # binary: nixos-26.05 still ships nodejs_22 22.23.1, and building the
       # source takes an hour. Drop nodejs-bin_22 once the channel catches up.
